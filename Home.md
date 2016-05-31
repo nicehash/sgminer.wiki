@@ -89,7 +89,7 @@ by miner)<br><br>
  
 ## Specifications (RFC)<br><br>
  
-Standard stratum protocol is used with adjustments explained in I.<br><br>
+Standard stratum protocol is used with adjustments explained in 1.<br><br>
  
 Miners should support extranonce.subscribe for optimal performance when
 mining on NiceHash.<br><br>
