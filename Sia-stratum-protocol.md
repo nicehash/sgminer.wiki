@@ -16,7 +16,7 @@ Following block header is used in Sia:<br><br>
  
 Nonce is splitted into 3 parts: ExtraNonce1, ExtraNonce1, RealNonce
 
-First up to 2 bytes of data is used for ExtraNonce1 in standard stratum
+First up to 3 bytes of data is used for ExtraNonce1 in standard stratum
 mining protocol. ExtraNonce1 is set for each miner by the pool and no two
 miners shall have same ExtraNonce1. Pool makes sure that no two miners
 ever perform same work.<br><br>
